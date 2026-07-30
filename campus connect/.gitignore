@@ -1,0 +1,16 @@
+target/
+*.log
+*.tmp
+*.iml
+.idea/
+.vscode/
+*.class
+*.jar
+*.war
+*.ear
+*.db
+.DS_Store
+# Ignore copied project node modules and build artifacts
+smart-campus/**/node_modules/
+smart-campus/**/dist/
+smart-campus/**/.env
